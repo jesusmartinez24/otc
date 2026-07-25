@@ -1,0 +1,102 @@
+TopMenuPanel 
+  id: topMenu
+  anchors.top: parent.top
+  anchors.horizontalCenter: parent.horizontalCenter
+  width: 1020
+  height: 32
+  image-source: /images/ui/top_bar_login
+  image-border: 5
+
+  TopMenuButtonsPanel
+    id: topLeftTogglesPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.right: parent.right
+
+  TopMenuButtonsPanel
+    id: topLeftButtonsPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.right: topLeftTogglesPanel.left
+    margin-left: 5
+
+  UIWidget
+    id: topLeftOnlinePlayers
+    visible: false
+    phantom: true
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.horizontalCenter: parent.horizontalCenter
+    size: 1 1
+
+    Label
+      id: topLeftOnlinePlayersLabel
+      visible: false
+      !text: ''
+
+  UIWidget
+    id: topLeftDiscord
+    visible: false
+    phantom: true
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.left: parent.left
+    size: 1 1
+
+    Label
+      id: topLeftDiscordStreamersLabel
+      visible: false
+      !text: ''
+
+  UIWidget
+    id: topLeftYoutube
+    visible: false
+    phantom: true
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.left: topLeftDiscord.right
+    size: 1 1
+
+    Label
+      id: topLeftYoutubeStreamersLabel
+      visible: false
+      !text: ''
+
+    Label
+      id: topLeftYoutubeViewersLabel
+      visible: false
+      !text: ''
+
+  TopMenuButtonsPanel
+    id: leftButtonsPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+
+  TopMenuFrameCounterLabel
+    id: fpsLabel
+    visible: false
+    phantom: true
+    text-auto-resize: true
+    anchors.top: parent.top
+    anchors.left: leftButtonsPanel.right
+
+  TopMenuPingLabel
+    id: pingLabel
+    visible: false
+    phantom: true
+    color: white
+    text-auto-resize: true
+    anchors.top: fpsLabel.bottom
+    anchors.left: fpsLabel.left
+
+  TopMenuButtonsPanel
+    id: rightButtonsPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.right: parent.right
+    padding-left: 0
+
+  TopMenuButtonsPanel
+    id: rightGameButtonsPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.right: prev.left
+    visible: false
